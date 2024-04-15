@@ -24,7 +24,7 @@ Try it and if you don't put an issue on this page:
 
 https://github.com/NFKSEngine/Nefk-Engine/issues
 
-
+This isn't done with everything yet
 
 
 (this file is also in mods)
