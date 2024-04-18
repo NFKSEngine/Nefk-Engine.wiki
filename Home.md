@@ -16,3 +16,6 @@ If you need to know something about Lua or want to add something about Lua in my
 
 "I'm happy to have my engine"
 
+
+"I don't know how to make the functions visible on the lua extras page... But hey, it's a reminder!!"
+
